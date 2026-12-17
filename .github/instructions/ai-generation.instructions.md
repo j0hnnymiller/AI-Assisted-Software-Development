@@ -25,6 +25,7 @@ Contributors generating or curating AI-assisted content (code, docs, diagrams, t
 ### Required post-creation steps
 
 1. Update `README.md` for durable artifacts with a short description and link.
+2. For every file supplied as context (selected, tagged, or attached) or opened/read for the task, inspect its metadata. In the final assistant response, include one `Chat ID: <id> — <file path>` entry for each file that has a `chat_id` field, even when multiple files share the same ID. Copy IDs exactly from the file metadata; do not infer, generate, or alter them. This makes the identifiers searchable in Copilot/VS Code session history.
 
 ## Placement and naming
 
